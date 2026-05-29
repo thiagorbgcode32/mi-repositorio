@@ -1,0 +1,32 @@
+meme_dict = {
+    "CRINJE": "Algo extremadamente raro o embarazoso",
+    "LOL": "Respuesta típica ante algo gracioso",
+    "ROL": "Reacción similar a LOL, pero con un tono distinto",
+    "CODA": "Situación que remata un comentario, como 'cierre' de una broma",
+    "BUEY": "Algo tonto o torpe en tono humorístico",
+    "PAM": "Ecuación o giro inesperado que rompe la conversación",
+    "NINJA": "Hábil solución rápida y discreta a un problema",
+    "FLEX": "Alarde excesivo de algo para llamar la atención",
+    "GAS": "Gran similitud con 'genial' o 'genio', uso irónico",
+    "SISÍ": "Expresión de sorpresa leve o incredulidad divertida",
+    "LPM": "Letra de pie de página para indicar que no se toma en serio",
+    "YAAA": "Afirmación alegre y prolongada",
+    "BRB": "Vuelvo enseguida, pausa corta en la conversación",
+    "TL;DR": "Resumen corto para indicar que el texto es largo",
+    "WTF": "Expresión de sorpresa o desconcierto (informal)",
+    "NGN": "No me digas, versión abreviada de 'no lo sabía'",
+    "SUS": "Sospechoso; de uso en contextos de meme y juegos",
+    "EZPZ": "Muy fácil; sin esfuerzo",
+    "GPI": "Gracias por invitar; usado para agradecer brevemente",
+    "PUNK": "Algo rebelde o fuera de lo común",
+    "RISA": "Risa intensa por algo cómico"
+}
+
+word = input("Escribe una palabra que no entiendas (en mayúsculas): ").strip().upper()
+
+description = meme_dict.get(word)
+
+if description:
+    print(description)
+else:
+    print("La palabra no está disponible en el diccionario.")
